@@ -5,3 +5,13 @@ Most recent standalone DynamoDB can be downloaded from [HERE](https://s3-us-west
 java -jar DynamoDBLocal.jar -inMemory
 ```
 In order to clean saved data, just terminate the process and execute it once more.
+
+To test configuration, compile and run the following code snippet:
+```scala
+import com.github.mkorman9._
+import com.github.mkorman9.DynamoDSL._
+import awscala.dynamodbv2._
+
+implicit val connection = DynamoDB.local()
+println("Connection established")
+```
