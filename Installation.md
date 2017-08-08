@@ -24,3 +24,5 @@ libraryDependencies += "com.github.seratch" %% "awscala" % "0.6.0"
 ```
 
 If you don't use any dependency management system, signed jar for every version can be downloaded from mvnrepository.com linked above. 
+
+[Running →](https://github.com/mkorman9/scala-dynamodb-mapper/wiki/Running)
